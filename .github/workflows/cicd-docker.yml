@@ -5,6 +5,7 @@ on:
     branches:
       - main
 
+
 jobs:
   build-and-push:
     name: Build & Push Docker Image
@@ -34,7 +35,7 @@ jobs:
           context: .
           file: Dockerfile
           push: true
-          tags: lamdb/it4409-sample:staging
+          tags: khoa2k4/it4409-cicd:staging
 
   deploy:
     name: Deploy to Server
